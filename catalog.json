@@ -52,6 +52,7 @@
     { "name": "ui-form", "path": "skills/ui-form", "category": "ui", "requires": ["mvi", "design-system"] },
     { "name": "ui-sheet-dialog", "path": "skills/ui-sheet-dialog", "category": "ui", "requires": ["navigation"] },
     { "name": "ui-react-web", "path": "skills/ui-react-web", "category": "ui", "requires": ["mvi", "web-bridge"] },
+    { "name": "web-scaled-frames", "path": "skills/web-scaled-frames", "category": "ui", "requires": [] },
     { "name": "ui-swiftui-ios", "path": "skills/ui-swiftui-ios", "category": "ui", "requires": ["mvi", "swiftui-bridge"] },
 
     { "name": "feature-auth", "path": "skills/feature-auth", "category": "feature", "requires": ["navigation", "startup", "database"] },
