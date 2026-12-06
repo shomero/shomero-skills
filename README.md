@@ -18,7 +18,7 @@ Each skill is a folder with one `SKILL.md`, short and precise: the shape, the ru
 |---|---|
 | Architecture | `kmp-module-layout`, `mvi-viewmodel`, `screen-states`, `usecase`, `repository`, `data-source`, `sqldelight-table`, `koin-annotations`, `navigation3`, `saved-state` |
 | Kotlin | `kotlin-conventions`, `code-comments` |
-| UI | `compose-screen`, `design-system`, `compose-insets-adaptive`, `compose-keyboard-mouse`, `compose-performance`, `ui-list-detail`, `ui-form`, `ui-sheet-dialog`, `ui-react-web`, `ui-swiftui-ios` |
+| UI | `compose-screen`, `design-system`, `compose-insets-adaptive`, `compose-keyboard-mouse`, `compose-performance`, `ui-list-detail`, `ui-form`, `ui-sheet-dialog`, `ui-react-web`, `web-scaled-frames`, `ui-swiftui-ios` |
 | Features | `feature-auth`, `feature-auth-hard-gate`, `feature-auth-soft-gate`, `feature-startup`, `feature-network`, `feature-logging`, `feature-analytics`, `feature-monitoring`, `feature-settings`, `feature-localization`, `feature-deep-links` |
 | Build | `gradle-conventions`, `build-flavors`, `r8-release`, `kmp-web-target`, `web-page-loader` |
 | Testing | `testing-kmp`, `coverage` |
